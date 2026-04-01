@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alpaca Image Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Alpaca Image Generator</h1>
+    
+    <div id="alpaca" class="alpaca">
+        <img id="bg" src="alpaca/backgrounds/blue70.png">
+        <img id="neck" src="alpaca/neck/default.png">
+        <img id="ears" src="alpaca/ears/default.png">
+        <img id="hair" src="alpaca/hair/default.png">
+        <img id="eyes" src="alpaca/eyes/default.png">
+        <img id="mouth" src="alpaca/mouth/default.png">
+        <img id="leg" src="alpaca/leg/default.png">
+        <img id="accesories" src="alpaca/accessories/headphone.png">
+    </div>
+
+    <h3>Personaliza tu Alpaca</h3>
+
+    <p>Pelo</p>
+    <button onclick="sethair('default')">default</button>
+    <button onclick="sethair('bang')">bang</button>
+    <button onclick="sethair('curls')">curls</button>
+    <button onclick="sethair('elegant')">elegant</button>
+    <button onclick="sethair('quiff')">quiff</button>
+
+    <p>Fondo</p>
+    <button onclick="setbg('blue70')">blue70</button>
+    <button onclick="setbg('blue60')">blue60</button>
+    <button onclick="setbg('blue50')">blue50</button>
+    <button onclick="setbg('blue40')">blue40</button>
+    <button onclick="setbg('blue30')">blue30</button>
+
+    <p>Cuello</p>
+    <button onclick="setneck('default')">default</button>
+    <button onclick="setneck('thick')">thick</button>
+    <button onclick="setneck('thin')">thin</button> 
+
+    <p>Orejas</p>
+    <button onclick="setears('default')">default</button>
+    <button onclick="setears('tilt-backward')">tilt-backward</button>
+    <button onclick="setears('tilt-forward')">tilt-forward</button>
+    <button onclick="setears('tilt-backward')">tilt-backward</button>
+    <button onclick="setears('tilt-forward')">tilt-forward</button>
+
+    <p>Ojos</p>
+    <button onclick="seteyes('default')">default</button>
+    <button onclick="seteyes('angry')">angry</button>
+    <button onclick="seteyes('naughty')">naughty</button>
+    <button onclick="seteyes('panda')">panda</button>
+    <button onclick="seteyes('smart')">smart</button>
+
+    <p>Boca</p>
+    <button onclick="setmouth('default')">default</button>
+    <button onclick="setmouth('astonished')">astonished</button>
+    <button onclick="setmouth('eating')">eating</button>
+    <button onclick="setmouth('laugh')">laugh</button>
+    <button onclick="setmouth('tongue')">tongue</button>
+
+    <br><br>
+
+    <button onclick="randomize()">Random</button>
+    <script src="script.js"></script>
+</body>
+</html>     
